@@ -13,3 +13,6 @@
 |October Week 5|26, 28, 29|6||
 |November Week 1|4, 6|2.5||
 |November Week 2|11, 13|2||
+|November Week 3|17|2||
+|December Week 1|2, 4|2.5||
+|December Week 2|8, 11|1||
