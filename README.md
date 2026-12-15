@@ -16,4 +16,4 @@
 |November Week 3|17|2||
 |December Week 1|2, 4|2.5||
 |December Week 2|8, 11|1||
-|December Week 3|14|3||
+|December Week 3|14, 15|3.5||
