@@ -6,6 +6,8 @@
 | [Jefferson Lab Project Overview](notes/2026_10_31_JeffersonLabProjectOverview.md) | 2026 10 31 |
 | [Creating Working Environment](notes/2026_11_04_CreatingWorkingEnvironment.md) | 2026 11 04 |
 | [Remote Workspace Setup](notes/2026_11_13_RemoteWorkspaceSetup.md) | 2026 11 13 |
+| [Project Reallignment](notes/2026_12_04_ProjectReallignment.md) | 2026 12 04 |
+| [Thesis Extraction Organization](notes/2026_12_18_ThesisExtractionOrganization.md) | 2026 12 18 |
 
 ## Timecard
 | Week | Dates | Hours | Verification |
@@ -16,4 +18,4 @@
 |November Week 3|17|2||
 |December Week 1|2, 4|2.5||
 |December Week 2|8, 11|1||
-|December Week 3|14, 15, 16|5.5||
+|December Week 3|14, 15, 16, 18|6.5||
